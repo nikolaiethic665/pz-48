@@ -20,47 +20,42 @@
     <main class="container py-5">
       <h1 class="page-title">События рядом</h1>
       <p class="page-lead mb-4"></p>
-      <!-- TODO 1: row и отступы между колонками -->
-      <section class="" aria-label="Афиша событий">
-        <div class="">
-          <!-- TODO: назначьте адаптивные классы колонке -->
-          <article class="">
+      <section class="row g-4" aria-label="Афиша событий">
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="card h-100">
             <div class="event-icon" aria-hidden="true">🎭</div>
-            <div class="">
+            <div class="card-body">
               <h2 class="card-title">Театральный вечер</h2>
-              <p class="text-secondary">Спектакль под открытым небом</p>
+              <p class="card-text text-secondary">Спектакль под открытым небом</p>
               <p><strong>Сб, 18:00</strong></p>
-              <a class="" href="#info">Подробнее</a>
+              <a class="btn btn-outline-primary" href="#info">Подробнее</a>
             </div>
           </article>
         </div>
-        <div class="">
-          <!-- TODO: назначьте адаптивные классы колонке -->
-          <article class="">
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="card h-100">
             <div class="event-icon" aria-hidden="true">🎨</div>
-            <div class="">
+            <div class="card-body">
               <h2 class="card-title">Городская галерея</h2>
-              <p class="text-secondary">Новые работы молодых художников</p>
+              <p class="card-text text-secondary">Новые работы молодых художников</p>
               <p><strong>Вс, 13:00</strong></p>
-              <a class="" href="#info">Подробнее</a>
+              <a class="btn btn-outline-primary" href="#info">Подробнее</a>
             </div>
           </article>
         </div>
-        <div class="">
-          <!-- TODO: назначьте адаптивные классы колонке -->
-          <article class="">
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="card h-100">
             <div class="event-icon" aria-hidden="true">🎵</div>
-            <div class="">
+            <div class="card-body">
               <h2 class="card-title">Музыка в парке</h2>
-              <p class="text-secondary">Живой концерт и творческие встречи</p>
+              <p class="card-text text-secondary">Живой концерт и творческие встречи</p>
               <p><strong>Пт, 19:30</strong></p>
-              <a class="" href="#info">Подробнее</a>
+              <a class="btn btn-outline-primary" href="#info">Подробнее</a>
             </div>
           </article>
         </div>
       </section>
-      <!-- TODO 2: оформление сообщения через alert -->
-      <div class="notice" id="info">
+      <div class="notice alert alert-info" id="info">
         Расписание может измениться. Проверяйте информацию перед посещением.
       </div>
     </main>
